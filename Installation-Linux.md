@@ -22,7 +22,7 @@ Otherwise pip will install it automatically as a dependence of mpi4py.
 pip install mpi4py
 ```
 
-2. Install petsc module and its dependencies
+3. Install petsc module and its dependencies
 
 On Debian like distributions, petsc is in the official repo. If you are administrator on your machine, you can use your package manager to install it:
 
@@ -36,13 +36,13 @@ Otherwise petsc is also available in pip. **Warning**: You'll receive several er
 conda install petsc
 ```
 
-3. Install petsc4py
+4. Install petsc4py
 
 ```sh
 pip install petsc4py
 ```
 
-4. Install PySIT
+5. Install PySIT
 
 ```sh
 cd <pysit/folder>
