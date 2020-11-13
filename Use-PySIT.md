@@ -4,7 +4,7 @@ Use PySIT
 First activate the environment you created at installation step:
 
 ``` bash
-conda activate pysit-env
+conda activate pysitenv
 ```
 
 You can find several example into the [test](https://github.com/simonlegrand/pysit/tree/master/tests) directory. The easiest way to execute them is to copy one of these example and to run it with:
